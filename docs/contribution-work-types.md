@@ -2,7 +2,7 @@
 
 > **Your remittances are your credit.** Help us build it.
 
-All LumensPay work is posted as **GitHub Issues** in the [Lumens-pay Labs](https://github.com/Lumens-pay-Labs) repositories. Every issue states the problem, the expected outcome, the files involved and clear **acceptance criteria**, so a contributor knows exactly when the work is done.
+All LumensPay and FlowFi work is posted as **GitHub Issues** in the [Lumens-pay Labs](https://github.com/Lumens-pay-Labs) repositories. Every issue states the problem, the expected outcome, the files involved and clear **acceptance criteria**, so a contributor knows exactly when the work is done.
 
 ---
 
@@ -13,6 +13,9 @@ All LumensPay work is posted as **GitHub Issues** in the [Lumens-pay Labs](https
 | [`lumenspay-backend`](https://github.com/Lumens-pay-Labs/lumenspay-backend) | API endpoints, Soroban event indexer, Lumen Score logic, cron jobs, webhooks |
 | [`lumenspay-frontend`](https://github.com/Lumens-pay-Labs/lumenspay-frontend) | Borrower and lender dashboards, wallet UX, accessibility, i18n |
 | [`lumenspay`](https://github.com/Lumens-pay-Labs/lumenspay) | Soroban contracts (loans, Lumen Pools, Remittance Passport NFT) and full-stack integration |
+| [`flowfi`](https://github.com/Lumens-pay-Labs/flowfi) | Payment streaming contract, backend, frontend, SDKs (TS, React, Python) and docs site |
+
+> Contribution work is posted **only** in these four Lumens-pay Labs repositories.
 
 ---
 
@@ -24,6 +27,7 @@ Something behaves differently from what the code, docs or contract promise.
 - Indexer missing or duplicating events after a restart
 - Loan amortization rounding errors
 - Wrong HTTP status codes or validation messages
+- 🌊 FlowFi: claimable-amount drift after `pause`/`resume`, or runway warnings firing late
 
 **Each issue includes:** steps to reproduce, expected vs actual behaviour, logs or a failing request, and the affected endpoint or file.
 
@@ -33,6 +37,7 @@ New capabilities that move the product forward.
 - New indexed contract events and the notifications they trigger
 - Remittance Passport NFT metadata improvements
 - Admin tooling for disputes, quarantine and webhooks
+- 🌊 FlowFi: new stream types, batch payroll UX, SDK methods in TS, React and Python
 
 **Each issue includes:** user story, proposed API shape or UI, data model changes and acceptance criteria.
 
@@ -49,6 +54,7 @@ Raising confidence in money-handling code.
 - Integration tests (Jest + Supertest) for loan, pool and auth flows
 - Indexer tests with mocked Soroban RPC responses
 - Regression tests for every fixed bug
+- 🌊 FlowFi: stream contract tests, API edge cases (auth expiry, CORS, graceful shutdown)
 
 **Each issue includes:** the target module, scenarios to cover and an expected coverage goal.
 
