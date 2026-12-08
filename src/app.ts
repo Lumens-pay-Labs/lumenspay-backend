@@ -116,7 +116,7 @@ app.use(requestIdMiddleware);
 app.use(requestLogger);
 
 app.get("/", (req: Request, res: Response) => {
-  res.send("RemitLend Backend is running");
+  res.send("LumensPay Backend is running");
 });
 
 // Per-dependency healthcheck timeout (ms). Keeps the /health endpoint from

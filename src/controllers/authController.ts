@@ -138,7 +138,7 @@ export const login = (req: Request, res: Response): void => {
   }
 
   const token = generateJwtToken(publicKey);
-  const cookieName = process.env.JWT_COOKIE_NAME ?? "remitlend_jwt";
+  const cookieName = process.env.JWT_COOKIE_NAME ?? "lumenspay_jwt";
 
   // Set secure, HTTP-only cookie to avoid leaking tokens in URL query parameters
   // for EventSource (SSE) connections.

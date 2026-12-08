@@ -260,7 +260,7 @@ describe("WebhookService", () => {
       const headers = callArgs[1]?.headers;
       const body = callArgs[1]?.body;
 
-      expect(headers["x-remitlend-signature"]).toBeDefined();
+      expect(headers["x-lumenspay-signature"]).toBeDefined();
 
       // Verify the signature is correct
       const crypto = await import("node:crypto");
@@ -268,7 +268,7 @@ describe("WebhookService", () => {
         .createHmac("sha256", secret)
         .update(body)
         .digest("hex");
-      expect(headers["x-remitlend-signature"]).toBe(expectedSignature);
+      expect(headers["x-lumenspay-signature"]).toBe(expectedSignature);
     });
   });
 

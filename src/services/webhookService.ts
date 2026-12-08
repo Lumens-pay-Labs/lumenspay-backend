@@ -260,7 +260,7 @@ async function postWebhook(
       method: "POST",
       headers: {
         "content-type": "application/json",
-        ...(signature && { "x-remitlend-signature": signature }),
+        ...(signature && { "x-lumenspay-signature": signature }),
       },
       body,
       signal: controller.signal,
