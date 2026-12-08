@@ -1,6 +1,25 @@
-# LumensPay Backend API
+<div align="center">
 
-Express.js backend service for the LumensPay platform, providing API endpoints for credit scoring, remittance simulation, and NFT metadata management.
+# ✦ LumensPay Backend
+
+**Your remittances are your credit.**
+
+*The API and indexer powering LumensPay, the credit layer for people who send money home, built on Stellar by [Lumens-pay Labs](https://github.com/Lumens-pay-Labs).*
+
+</div>
+
+## The LumensPay identity
+
+LumensPay starts from a simple idea: **if you reliably send money home every month, you are creditworthy.** Banks ignore that history. LumensPay turns it into a portable on-chain reputation.
+
+| LumensPay term | What it means |
+|---|---|
+| **Lumen Score** | A borrower's credit score (300–850), built from repayments and remittance history and indexed from on-chain events |
+| **Remittance Passport** | The NFT that records a sender's remittance track record and works as proof of reliability and collateral |
+| **Lumen Pools** | Lending pools where lenders deposit stablecoins and earn transparent yield |
+| **Fair Loans** | Loans with clear amortization schedules, no hidden fees, and a right to contest a default |
+
+> 📘 Reviewing this project? Start with the [reviewer workflow](docs/reviewer-workflow.hackmd.md) and the [types of work we post](docs/contribution-work-types.md).
 
 ## Overview
 

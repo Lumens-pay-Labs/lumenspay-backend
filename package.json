@@ -1,7 +1,7 @@
 {
-  "name": "backend",
+  "name": "lumenspay-backend",
   "version": "1.0.0",
-  "description": "",
+  "description": "LumensPay API and Soroban event indexer: Lumen Score credit scoring, loans, Lumen Pools and Remittance Passport metadata",
   "main": "dist/index.js",
   "type": "module",
   "scripts": {
